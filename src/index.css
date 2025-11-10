@@ -1,0 +1,68 @@
+:root {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.4;
+  font-weight: 400;
+  color: #0f172a;
+  background-color: #f3f4f6;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f3f4f6;
+}
+
+#root {
+  padding: 24px;
+}
+
+.shell {
+  max-width: 1280px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  padding: 20px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+button {
+  border: 1px solid #cbd5f5;
+  background: #e0e7ff;
+  color: #1e1b4b;
+  border-radius: 999px;
+  padding: 6px 16px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+button[aria-pressed='false'] {
+  background: #fff;
+  color: #475569;
+}
+
+svg {
+  background: #f8fafc;
+  border: 1px dashed #d0d7ea;
+  border-radius: 12px;
+}
+
+.node {
+  transition: transform 0.1s;
+}
+
+.node-group:focus-visible .node {
+  outline: 3px solid #6366f1;
+}
